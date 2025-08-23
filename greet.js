@@ -1,1 +1,5 @@
-let x = 5
+function greet() {
+    console.log("Hello, World!")
+}
+
+greet()
